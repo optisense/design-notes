@@ -1,0 +1,144 @@
+- [Jackson's role at SkyFi](user_role_skyfi.md) — Product Designer, team, reporting
+- [Always use real tokens/type styles](feedback_real_tokens_and_type_styles.md) — no hardcoded hex/RGB or ad-hoc fonts
+- [Individual→Org missing states](project_individual_to_org_states.md) — tile fixes; [transition PRD](project_individual_to_org_transition.md)
+- [Figma gotchas hub](feedback_figma_gotchas_hub.md) — general, sizing, clone, autolayout paint, instance API limits, collab families
+- [Figma flow audit accuracy](feedback_figma_flow_audit_accuracy.md) — verify findings by screenshot, not name search
+- [Fresh-Eyes Log project](project_fresh_eyes_log.md) — onboarding exercise: rules, timeline, flows
+- [Onboarding doc locations](reference_skyfi_onboarding_docs.md) · [reading list](reference_skyfi_onboarding_reading_list.md)
+- [Fresh-eyes live capture workflow](feedback_fresh_eyes_workflow.md) — batch notes, no per-item doc-sync
+- [SkyFi design system: index](reference_skyfi_design_system.md) — ❖ Constellation Library pointer + query instructions
+- [Component Naming Standards](reference_design_system_component_naming_standards.md) — structure, SIP code-names, lifecycle
+- [Design system: colors](reference_design_system_colors.md) — primitive ramps, semantic tokens
+- [Design system: typography](reference_design_system_typography.md) — real `{Weight}/{Size}` TEXT styles
+- [Design system: spacing & shadow](reference_design_system_spacing_shadow.md) — tokens; shadow policy
+- [Design "Patterns" doc](reference_design_patterns.md) — fixed panels, drill-in not modal-on-modal, empty states
+- [Design system: icons](reference_design_system_icons.md) — Lucide set; icon-resize stroke bug; chevron size-by-context ladder on wiki
+- [Design system: core components](reference_design_system_components_core.md) — buttons, inputs, overlays, nav
+- [Design system: product components](reference_design_system_components_product.md) — Archive, AOI/tasking, cart
+- [Design system: Rowan feature](reference_design_system_rowan_feature.md) — components/styles for Rowan AI chat
+- [Design system: logos & partners](reference_design_system_logos_partners.md) — SkyFi/provider/white-label logos
+- [Design system: migration status](reference_design_system_migration_status.md) — Chakra v2→v3, deprecation naming
+- [Design system audit project](project_design_system_audit.md) — Tasking audit, Staging→Constellation
+- [SkyFi feature ideas](project_skyfi_feature_ideas.md) — scratch list of raw feature ideas, not yet tracked
+- [45-day checklist](project_45_day_checklist.md) — by category; bulk import/testing/audit = "the project"
+- [Design process & standards](reference_skyfi_design_process.md) — lifecycle/roles/status/naming
+- [Design principles](reference_skyfi_design_principles.md) — 7 shared values, mirrors eng
+- [RBAC / Sub-Orgs Figma file](project_rbac_suborgs_figma.md) — section map + SFEC refs
+- [Sub-orgs context](project_suborgs_context.md) — v2 budget focus; [dev access](project_suborgs_dev_access.md) blocked
+- [SkyFi dev contacts](reference_skyfi_dev_contacts.md) — #dev-commercial/#devops channels, key eng contacts
+- [Sub-orgs docs & stakeholders](reference_suborgs_docs.md) — PRD/design-review links, PM/designer names
+- [SFEC-3117 CSV bulk invite](project_sfec3117_csv_bulk_invite.md) — org/sub-org matching bug; Bulk Update action bar
+- [Rowan × Home Screen integration](project_rowan_home_integration.md) — inline-actions direction, build history
+- [Sub-Orgs flows page](project_suborgs_flows_page.md) — org creation, switcher, budget/credits, invites
+- [Sub-Orgs design-review notes](project_suborgs_review_notes.md) — opportunities/edge-cases doc, quick-wins tracker
+- [Bulk Delete My Areas](project_bulk_delete_my_areas.md) — checkbox slide-in, under Collection Orch scope
+- [Collection Orchestration](project_collection_orchestration.md) — entry-point/mode-switch exploration; [Projects entry](project_collection_orch_projects_entry.md)
+- [Design team restructuring](project_design_team_restructuring.md) — Dominic gone, team now just Ryan+Jackson
+- [Advanced Options: filter vs. finishing](project_advanced_options_filter_finishing_touch.md) — FINAL: Surface Reflectance + Vantor FastView
+- [Upload Flow Rework](project_upload_flow_rework.md) — 5-screen concept; task+project conflict resolved, Archive gap open
+- [AOI import validation](project_aoi_import_validation.md) — >500pts/self-intersect fail silently; Ryan's inline-fix pattern
+- [Skyfi Drive asset preview](project_skyfi_drive_asset_preview.md) — Dominic's start, now Ryan's active build
+- [Tasking Revamp initiative](project_tasking_revamp_initiative.md) — separate from CO; fileKey bBUEu096HKrihoFFhLKBl3
+- [Workspace Projects design reference](reference_workspace_projects_design.md) — live in beta; full PRD, real screens
+- [Maritime Awareness in Projects](project_maritime_awareness_in_projects.md) — AIS layers, timeline scrubber
+- [ATAK/TAK plugin](project_atak_tak_plugin.md) — punch list; Ryan flags as time-sink risk, deprioritized
+- [BlackSky provider integration](project_blacksky_provider_integration.md) — PRD scope confirmed, 4 directions built
+- [Welcome screen analytics](project_welcome_screen_analytics.md) — panel vs. rail nav usage, redesign priorities
+- Argus/Snowflake: [PRESSES_CLEAN gap](reference_argus_button_presses_data.md) · [scope gap](reference_argus_snowflake_scope.md) · [data-trust](feedback_argus_data_trust.md)
+- [Rowan shipped baseline](project_rowan_shipped_baseline.md) — current UX structure, RESIN-origin audit
+- [Rowan v2 exploration](project_rowan_v2_exploration.md) — 13 areas; Gold Card + Opportunity Set table build
+- [Table primitive build](project_table_primitive_build.md) — ❖ Table primitives; [Chakra ref](reference_chakra_table_component.md)
+- [Rowan launch analytics](project_rowan_launch_analytics.md) — 2.2x adoption/engagement/revenue lift
+- [Rowan event tracking](reference_rowan_event_tracking.md) — use raw WEB_APP.BTN_PRESS_SAFE (has TITLE); event decoder
+- [Rowan point-of-decision build](project_rowan_poi_actions_build.md) — AOI-anchor/tasking/cart; Power-Ups conflict
+- [Customer pain points analysis](project_customer_pain_points_analysis.md) — segment approach, diagnostic report
+- [Tasking/cart funnel analysis](project_tasking_cart_funnel_analysis.md) — blocked, broken user-id link; [ORDERS.PARAMETERS](reference_orders_parameters_schema.md)
+- [Arcadia Army SIP](project_arcadia_army_sip.md) — branding finalized & shipping; favicons theme-aware
+- [PeiShui Rowan i18n](project_peishui_rowan_i18n.md) — Taiwanese gov white label; hallucination-in-Chinese risk open
+- [Claude background-audit feedback](feedback_claude_background_audits.md) — Jackson values hand-off-and-walk-away audits
+- [Bulk Import v2 filter tabs](project_bulk_import_v2_filter_tabs.md) — text-token cleanup, equal-width tabs
+- [Constellation publish workflow](feedback_constellation_publish_workflow.md) — Staging vs direct edit; [graduation blocker](feedback_figma_staging_constellation_graduation.md)
+- [Purchase awareness (Black Bear PRD-04)](project_purchase_awareness_blackbear.md) — Dominic's project; filter-msg Qs open
+- [SOCOM SIP debranding](project_socom_sip_debranding.md) — no-VPN debranded screens; tenant-leak Qs open
+- [SkyFi planning cadence](reference_skyfi_planning_cadence.md) — biweekly CX meeting; weekly design commit
+- [Design Sync log](project_design_sync_20261005.md) — weekly syncs; also _20261026/1102/1130/1202, _20260921/23/30
+- [Provider selection pattern](project_provider_selection_pattern.md) — "system-selected" card, 3 overrides
+- [Point-based tasking](project_point_based_tasking.md) — decisions + 12/10 mockups; sticky 428:1264 = source of truth
+- [Pass-selection warnings](project_pass_selection_warnings.md) — off-nadir/cloud pattern; "designs don't stay implemented"
+- [Samples page redesign](project_samples_page_redesign.md) — SFEC-1088, Phase 1 live, active testing w/ known bugs
+- [Thermal provider designs](project_thermal_provider_designs.md) — day/night terminology, archive-holdback scoping
+- [Projects feature testing process](project_projects_feature_testing_process.md) — blind testing, shared feedback sheet
+- [SkyFi eng collaboration norms](feedback_skyfi_eng_collaboration.md) — propose incremental changes, use #dev-commercial
+- [Image Type Filter exact-mirror rule](feedback_image_type_filter_exact_mirror.md) — must clone Sensor Selector exactly
+- [Aspeya's communication style](feedback_aspeya_communication_style.md) — frequent comments = normal, ~10min response
+- [Rowan Admin & Settings](project_rowan_admin_settings.md) — Memory(824)+Customizer(827), review pending
+- [Rowan Gold Card/Project Card/Message Block](project_rowan_gold_components.md) — root-caused recurring hover-opacity bug
+- [Ryan/Jackson 1:1 10/6](project_ryan_jackson_20261006.md) — gray-not-gold; [gray-card hover](project_gray_card_hover_pattern.md)
+- [Ground designs in real evidence](feedback_ground_in_real_evidence.md) — pull real content before claiming a fix works
+- [Rowan Customizer build](project_rowan_customizer_build.md) — PD-827/RWN-430; real 440px drawer, RBAC gating
+- [Rowan tasking recommendation cards](project_rowan_tasking_recommendation_cards.md) — automation-vs-form-helper tension
+- [Short notes in chat, not artifacts](feedback_short_notes_in_chat.md) — default to plain chat text
+- [Text Hierarchy (Custom) token build](project_text_hierarchy_custom_token.md) — no vars on remote collections
+- [Robinhood collab favicon](project_robinhood_collab_favicon.md) — root cause: theme-swap; [diagnosis lesson](feedback_favicon_theme_contrast_diagnosis.md)
+- [Ryan's review patterns](feedback_ryan_review_patterns.md) — realistic placeholder content
+- [Rowan Resources & Skills adoption](project_rowan_resources_skills.md) — PD-822/RWN-370; AOI-reshape trust issue
+- [Rowan Projects Phase 2 PRD](project_rowan_projects_phase2_prd.md) — PD-826/RWN-513; [open-Qs audit](project_phase2_open_questions_audit.md)
+- [Constellation loading/action/panel-size patterns](feedback_figma_constellation_loading_and_action_patterns.md) — real Skeleton, fixed Panel size
+- [Jackson's writing voice](feedback_jackson_voice_writing.md) — no em dashes, casual Slack; short+long as separate drafts
+- [Ryan's full punch-list cleanup](project_constellation_ryan_punchlist_cleanup.md) — Filters split, Advanced Options merged
+- [Screen Archive live-app parity](project_screen_archive_live_parity.md) — rebuilt; [relink](project_screen_archive_relink.md) 112
+- [Border token contrast gotcha](feedback_border_token_contrast.md) — border/border is ~9% contrast, reads as no stroke
+- [Tasking text-style audit](project_tasking_text_style_audit.md) — live font weights; [application](project_tasking_text_style_application.md) 203/210
+- [Timezone Selector rebuild](project_timezone_selector_rebuild.md) — real Segmented Control; nested-slot FILL gotcha
+- [Rowan color token audit](project_rowan_color_token_audit.md) — 34 hardcoded hex found; gradients need Paint Styles
+- [Rowan-in-Commercial component swap](project_rowan_in_commercial_component_swap.md) — 13 instances swapped to masters
+- [Multi-AOI tasking workflow video](project_multi_aoi_tasking_workflow_video.md) — real AFRL session; Vantor gap
+- [AOI Layers Bulk Manage gap](project_aoi_layers_bulk_manage_gap.md) — row↔map sync + bulk order/archive are real gaps
+- [Segmented Control stroke debate](project_segmented_control_stroke_debate.md) — option I/K built as live Style variant
+- [Ryan entry-point deliverable](project_ryan_entry_point_deliverable.md) — 5-option board; narrowed to 3, PM-confirmed
+- [Nav bar restructure exploration](project_nav_bar_restructure_exploration.md) — global top tabs built in Sandbox
+- [Separator punctuation convention](project_separator_punctuation_convention.md) — interpunct vs bar, not yet codified
+- [Eagle-eye segmented control icon](project_eagle_eye_segmented_control_icon.md) — Ryan approved; handoff to Daniel/Angel
+- [Surface container component](project_surface_container_component.md) — ❖ Surface built in Staging per Ryan's ask
+- [Icon Button fixes](project_icon_button_fixes.md) — fixed Ryan's blockers 1-6; #7 flagged to Ryan
+- [Rowan welcome/chat landing screen](project_rowan_welcome_experience.md) — sidebar+one-line input; "first 5 minutes"
+- [Projects: unresolved layer error state](project_projects_unresolved_layer_state.md) — retry questions, warning-color debate
+- [Cart: assign items to project](project_cart_assign_to_project.md) — hybrid of per-item + "add all to project"
+- [Projects multi-select + spatial search](project_projects_multiselect_and_spatial_search.md) — action bar, map search, activity dot, filters
+- [Clickable-prototype peer session](reference_clickable_prototype_peer_session.md) — "Figma designs to clickable prototype" + artifact URL
+- [Compact layout keeps original sizes](feedback_compact_layout_keep_original_sizes.md) — rearrange into one line, don't shrink unless asked
+- [Order/cart/receipt audit](project_order_cart_receipt_audit.md) — Cart/Item now 13 variants in Staging, not yet in Constellation
+- [My Orders gap audit](project_my_orders_audit.md) — Staging components audited, graduated to Constellation 12/11, Screen Archive screen rebuilt; Recurrence + Mosaic pieces still in Staging
+- [Meeting notes ≠ final decision](feedback_meeting_notes_not_final_decision.md) — a well-received proposal can still get reversed after
+- [Figma annotations: plain language](feedback_figma_annotation_plain_language.md) — stickies/callouts scannable, not jargon-heavy
+- [Mosaicking PRD](project_mosaic_ordering_prd.md) — SFEC-4093; overlap debate, card-button interaction, no-meter footer
+- [Mosaic footer: % of AOI + overlap language rollout](project_mosaic_overlap_language_rollout.md) — screen 04's changes ported to 03/05/05b
+- [Testing ownership debate 11/12](project_testing_ownership_debate_20261112.md) — Mike escalating to Julian/Emil; Jackson's take saved
+- [Jackson's concurrent Figma edits](feedback_jackson_concurrent_figma_edits.md) — diff full text style, not just characters, when replicating
+- [SkyFi rebrand 2026](project_skyfi_rebrand_2026.md) — scope unknown; risk to Rowan gold branding + design system colors/type
+- [Figma .characters overwrite strips formatting](feedback_figma_characters_overwrite_strips_formatting.md) — use range APIs or reapply
+- [Mosaic nesting + interaction spec](project_mosaic_nesting_and_interaction_spec.md) — hover/selected spec, Image Card states
+- [New frames for iterations](feedback_new_frames_for_iterations.md) — clone into new frames, keep old ones, sticky per option
+- [Don't extrapolate UI conventions](feedback_dont_extrapolate_ui_conventions_across_contexts.md) — ground each in its own ref
+- [Ryan GitHub PRs Dec 2026](project_ryan_github_prs_dec2026.md) — Mapview styles PR #4 (approved), Constellation raw-hex audit #24/#25
+- [Aspeya 1:1 Dec 7](project_aspeya_1on1_20261207.md) — Pro revamp context; Mosaics + CO feedback and action items
+- [Moved button renders black/no label](feedback_figma_moved_button_stale_layout.md) — recreate the instance fresh; API reads look fine
+- [CO footer/header rollout Dec 7](project_co_footer_header_rollout_20261207.md) — Option 6 layout, footers, headers, Remove pattern
+- [Data Table graduation Dec 7](project_data_table_graduation_20261207.md) — primitive in Constellation, Mosaic swapped, old copies to retire
+- [swapComponent + slot gotchas](feedback_figma_swapcomponent_and_slot_gotchas.md) — sizing reset, ID changes, duplicate slot names block publish
+- [CO componentization plan](project_co_componentization_plan.md) — CO screens to components; Resolution swap done 12/10
+- [Alerts/toasts → Chakra v3](project_alerts_toasts_chakra3_alignment.md) — graduated 12/9; CO + Mosaic swapped, other pages pending
+- [Rowan AOI Card + Popover](project_rowan_aoi_card_popover.md) — Ryan built in Staging 12/9; 25 vs 500 km² mismatch, instance status unverified
+- [Menu component exploration](project_menu_component_exploration.md) — Ryan Staging 12/9, Projects updates; Item sm/md/lg, groups, submenu, radio
+- [Constellation-Audit #11 typography](project_constellation_audit_issue11_typography.md) — text styles vs code; 6 unpublished styles
+- [Deprecation description notice](feedback_deprecation_description_notice.md) — dated "Deprecated YYYY-MM-DD: use X instead"
+- [Never use deprecated design assets](feedback_never_use_deprecated_design_assets.md) — standing rule + how to check + known deprecated list
+- [Bulk-swap script gotchas](feedback_figma_bulk_swap_script_gotchas.md) — collect ids first, guard ABSOLUTE, re-set sizing, rollback
+- [Mosaic footer component](project_mosaic_footer_component.md) — built in Staging 12/9; swap into screens pending publish
+- [Recurring orders designs](project_recurring_orders_designs.md) — PRD/epics/Figma links; June vs Sept frames; component decision pending
+- [Memory backup to design-notes](project_memory_backup_design_notes.md) — local git ready; push blocked by 403 (paused 12/11)
+- [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
+- [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
+- [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — Ryan's own-component vs slots-shell question, options A/C, done vs held, reply draft
+- [Order Detail item card components](project_order_detail_item_card_components.md) — 12/11 WIP set built in Staging; cards 2-8 not converted; slot/nested gotchas
+- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item
