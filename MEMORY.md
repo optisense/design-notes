@@ -108,7 +108,7 @@
 - [Clickable-prototype peer session](reference_clickable_prototype_peer_session.md) — "Figma designs to clickable prototype" + artifact URL
 - [Compact layout keeps original sizes](feedback_compact_layout_keep_original_sizes.md) — rearrange into one line, don't shrink unless asked
 - [Order/cart/receipt audit](project_order_cart_receipt_audit.md) — Cart/Item now 13 variants in Staging, not yet in Constellation
-- [My Orders gap audit](project_my_orders_audit.md) — Staging My Orders components: audit, cleanup, code grounding; not yet graduated
+- [My Orders gap audit](project_my_orders_audit.md) — Staging components audited, graduated to Constellation 12/11, Screen Archive screen rebuilt; Recurrence + Mosaic pieces still in Staging
 - [Meeting notes ≠ final decision](feedback_meeting_notes_not_final_decision.md) — a well-received proposal can still get reversed after
 - [Figma annotations: plain language](feedback_figma_annotation_plain_language.md) — stickies/callouts scannable, not jargon-heavy
 - [Mosaicking PRD](project_mosaic_ordering_prd.md) — SFEC-4093; overlap debate, card-button interaction, no-meter footer
@@ -136,3 +136,9 @@
 - [Bulk-swap script gotchas](feedback_figma_bulk_swap_script_gotchas.md) — collect ids first, guard ABSOLUTE, re-set sizing, rollback
 - [Mosaic footer component](project_mosaic_footer_component.md) — built in Staging 12/9; swap into screens pending publish
 - [Recurring orders designs](project_recurring_orders_designs.md) — PRD/epics/Figma links; June vs Sept frames; component decision pending
+- [Memory backup to design-notes](project_memory_backup_design_notes.md) — local git ready; push blocked by 403 (paused 12/11)
+- [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
+- [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
+- [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — Ryan's own-component vs slots-shell question, options A/C, done vs held, reply draft
+- [Order Detail item card components](project_order_detail_item_card_components.md) — 12/11 WIP set built in Staging; cards 2-8 not converted; slot/nested gotchas
+- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item
