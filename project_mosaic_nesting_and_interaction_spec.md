@@ -1,0 +1,58 @@
+---
+name: project-mosaic-nesting-and-interaction-spec
+description: "Resolved the 'does mosaic nest like an analytic in My Orders' question from the 12/2 design sync, and built the hover/selected/multi-select interaction spec Ryan asked for; also extended Archive/Image Card with real Hover/Selected states"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 7340c45e-3db9-4e0b-943c-b4e4a3a744cc
+  modified: 2026-12-04T02:20:41.827Z
+---
+
+Follow-up work from [[project_design_sync_20261202]]'s two open items: Chris Halverson's My Orders nesting question, and Ryan's ask for a standalone interaction spec (hover/selected/multi-preview) that doesn't require reading the full PRD.
+
+## My Orders nesting — answered, grounded in real code
+Pulled the actual Design Sync transcript (not just notes) and confirmed Ryan's exact framing: "is a mosaic a top-level item with nested images underneath, like an analytic, or just an item?" Code-grounded the answer via `optisense/skyfi-web`: the real dependency-nesting mechanism (`items: StandardOrderItem[]` on the parent + `ChildDependencyIndicator`'s elbow-connector rendering) is real, shared infrastructure already used by `INSIGHT` items — not something to invent. **Important caveat found**: `itemType.ts` only defines `ARCHIVE | TASKING | INSIGHT` today — `MOSAIC` has zero backend representation, so this is greenfield, not a reconciliation.
+
+Built 4 real variants in Staging (`DeV14owQKvNZY4rz0tRkCo`) + the mosaic file, all using real cloned screen content, not mockups:
+1. List-page `Orders/Order Group` example — mosaic as top-level item (puzzle icon, added as a real `ItemType=Mosaic` variant on `Orders/Order Icon`) with 2 nested scene rows via the real dependency connector.
+2. Detail-page dependency-connector version (external rows below the card).
+3. Detail-page collapsible "N Source Images" disclosure section.
+4. Detail-page inline connector rows (rows embedded directly in the card body) — **this is the one Jackson picked** as the reference to standardize on.
+
+All four published to Staging and instanced into the mosaic file's "Cart Card - Mosaic" section with `Helper/Sticky Note` annotations explaining each.
+
+## Interaction spec built — "Mosaic: Hover & Selected States" (node `794:7942` in the mosaic file)
+Ryan's exact ask (from transcript): designs need to stand alone for engineering grooming, specifically illustrating hover (dotted, shows preview if available), selected (solid, shows preview), and — the one most likely to be missed — **multiple previews visible at once**, unlike anywhere else in the product today.
+
+Built 5 cells, all cloned from real screen footprints (not freehand), with a real-feeling vignette each time real screenshots were taken:
+- Hover, Selected, Hover + Selected (dotted ring outside the solid border — Jackson's explicit correction after I first tried "just thicken the line," which didn't read as a second signal), Multiple selected at once, and Overlap: opacity stacks (zoomed to show the three-way contrast: unshaded map → single-darkened footprint → double-darkened overlap wedge).
+
+**Real bug found and fixed**: stroke weights must scale proportionally with each cell's zoom factor (same discipline as icon stroke-scaling elsewhere) — setting an absolute "real screen" stroke weight on a shrunk-down preview makes borders disproportionately thick. Formula: `strokeWeight = baseRealWeight * (cellWidth / realMapAreaWidth)`.
+
+## Archive/Image Card — real Hover/Selected states added to Constellation (published)
+Jackson's scope decision: add a real `State` property (Default/Hover/Selected/Hover + Selected) to the existing `Archive/Image Card` component (`2242:1290`, Constellation Library `Wp2S9zsRL4Xkc6l0G4oqjd`), crossed with the existing `Type` (Collapsed/Error/Expanded/Expanded Error) — only `Type=Collapsed` combinations were built; Error/Expanded combinations left open, flagged rather than guessed.
+
+Grounded in real already-built reference instances in the mosaic file (`561:5778` hover, `561:5737` selected) after an initial wrong attempt — see [[feedback_dont_extrapolate_ui_conventions_across_contexts]]. Real recipe: Hover and Selected share the identical solid `theme/brand/border highlight` border at the same weight; only the fill differs (`theme/brand/bg highlight transparent` wash vs. `theme/brand/bg selected` peach). Hover + Selected layers the same wash on top of the selected peach base (two-layer fill: base + 10%-opacity wash), per Jackson's explicit description — darkens it slightly rather than introducing a new color. Selected should **not** include a checkbox (corrected after I mistakenly copied one from a reference instance that turned out to include unrelated screen-specific content).
+
+Also fixed while in there: `Type=Expanded`'s border was bound to `theme/orange/orange focusRing`, inconsistent with the new Selected convention — rebound to `theme/brand/border highlight`.
+
+**Real nuance flagged, not resolved**: `Type=Expanded`'s default fill already reuses `theme/brand/bg selected` (the same peach as Selected) — meaning an unselected-but-expanded card looks visually identical to a selected one today. Documented explicitly in a new spec section ("Archive/Image Card: Expand & Select — How They Work Together", node `820:8745`) rather than silently building around it. "Expanded + Selected" does not exist as a real variant yet — built as a flagged mockup only.
+
+After Jackson published, swept the whole mosaic file and converted **15 detached/hand-built "Archive/Image Card" frames** (not real component instances, scattered across 8 screens) into real instances of the correct state, matched by fill color (white→Default, peach→Selected) — preserved position and list order exactly.
+
+**How to apply**: if picking up further Archive/Image Card or mosaic-nesting work, these are the real node references — don't rebuild from scratch. The Error/Expanded × Hover/Selected combinations and "Expanded + Selected" as a real variant are the two concrete open follow-ups.
+
+## Expanded-state chevron fix, 2026-12-04
+In the "Expand & Select" spec section (820:8745), the two expanded cards (820:8791 Expanded, 820:9095 Expanded + Selected mockup) showed chevron-down. Swapped the nested icon instance on each to the real `Icon/Lucide/chevron-up` (Constellation key e8a4e6543a8294ccbf81af31a9da02a11986cc26), instance overrides only. **Source already fixed:** Ryan updated the Constellation `Archive/Image Card` Expanded variant (Jackson, 2026-12-04), so my instance overrides are just local belt-and-suspenders until the library update is accepted in this file. Also screenshotting a just-edited nested node returned a stale render; screenshot a stable ancestor.
+
+## Archive/Image Card State=Disabled added in Constellation, 2026-12-04 (UNPUBLISHED)
+Jackson asked for a real Disabled state matching the mosaic ghost card. Built directly in Constellation (`Wp2S9zsRL4Xkc6l0G4oqjd`, page "Archive", set `2242:1290`) as variant `State=Disabled, Type=Collapsed` (node `5050:908`): clone of Default Collapsed (`2242:1312`) at 0.45 node opacity, no message on the card, Fast-Add button left at its default state. Set's State options now: Default, Hover, Selected, Hover + Selected, Error, Error + Hover, Disabled (note library was restructured by Ryan since my earlier notes; Error states exist now). **Pending Jackson:** publish with a clear note + heads-up in #design-internal first (Ryan's rule for a change to a published component). Not built: Disabled × Expanded; the disabled table row (checkbox disabled + 0.45) is still only a local pattern. After publish, the file's ~hand-set 0.45-opacity ghost cards in the mosaic file could be swapped to real State=Disabled instances.
+**Published + swapped, 2026-12-04:** Jackson published; `State=Disabled, Type=Collapsed` variant key `cc0297eb24f3604c6e79da6803a5d11f8b9d91c3`. In the mosaic file, swapped the 3 hand-dimmed ghost cards (561:5777, 561:6006, 87:2039) to the real variant (verified State=Disabled, opacity 0.45 kept as instance value).
+
+## Scenes-as-metadata iteration, 2026-12-04 (new frames, old ones untouched)
+Trigger: Ryan's/Chris Halverson's Figma comments on My Orders nesting. Ryan: child rows all show the same AOI (misleading); doubts children should be addable to projects (bad-actor price comparison); asked why metadata shows at checkout but not after delivery. Chris (BE, "not settled"): scenes shouldn't be full Items like an analytic dependency; likely no single-scene download or analytic input in Phase 1; best to treat scenes as **metadata of the whole mosaic after checkout**, not parent/child. PRD (v6, 12/2) + SFEC-4102 say delivery includes "each scene's section inside the AOI" (clipped to AOI, not full raw scenes) but never say sections are separately downloadable; PRD open Q5 decided 11/18. Proposed to Yordan: confirm sections aren't standalone items in Phase 1.
+Built new section "Scenes as Mosaic Metadata (Phase 1 iteration)" (`914:9217`, right of the old Cart Card/My Orders section): list row `914:9218` (one mosaic row, "Mosaic · 2 scenes · Feb 27 to Mar 2", child rows hidden not deleted since it's an instance), detail expanded `914:9325` + collapsed `914:9447` (plain "Scenes (2)" list: date, 7 cm, cloud, area of AOI; no thumbnails/status/price/actions), 3 stickies. Cart card (`Cart/Item v2`) already metadata-style, unchanged. Jackson's earlier pick (variant 4, connector rows) is superseded pending Yordan's confirmation.
+**Polish pass, same day:** detail frames rebuilt (expanded `918:9505`, collapsed `918:9654`; old 914:9325/914:9447 gone). Detached from their Staging component to add rows (expanded frame is no longer an instance). Scene rows now: 64px satellite thumbnail (imageHash copied from Image Card thumbnail), title `Semibold/Small`, inline data row with Lucide calendar-1 / ruler / sun / Intersection icons in `Regular/XSmall`, text fills bound to `text/fg`. Header mosaic thumbnail also image-filled. Stickies repositioned/reworded (no longer say "no thumbnails"). Screenshotting the whole section right after edits returned stale renders; screenshot the individual frame.
+**Option 3 added, same day:** `922:9445` in section 914:9217 (x=2783): connector-row layout (clone of 763:7824, detached) where each scene row is a bordered card with 56px thumbnail, title + inline icon data line, chevron; scene 1 open shows the cart card's 8-field metadata grid (cloned from 326:2828, resolution set to 7 cm), scene 2 closed. Sticky 922:9652. Note this is the parent/child-looking pattern Chris advised against for Phase 1; kept as a comparison option.
+**Icon stroke audit, same day:** 76 Lucide icon instances checked (new section 914:9217 + spec section 820:8745). The 16 data icons I'd resized to 14px in the new section still had native stroke 2 (expected 2*14/24=1.1667) — fixed all 16, re-audit clean (48 icons, 0 off). Chevrons (20px) were fine. Pre-existing, untouched: the 16px calendar/ruler/sun (0.887) and chevron-right (0.889) inside Archive/Image Card instances in 820:8745 sit below the 2*16/24=1.333 rule — library card's own treatment, flagged to Jackson not changed. Lesson: after `.resize()` on a Lucide instance, always set strokeWeight = 2*size/24 on the nested vectors.
+**List view v3 (Jackson's call after finding 914:9218 unclear):** new frame `924:9387` in section 914:9217 — mosaic row keeps its own icon buttons; the 2 scenes sit underneath as connector child rows but info-only (hidden Add name, Right Column with action buttons + price). Each child shows its own area ("60.00 km² of AOI · Feb 27") per Ryan's same-AOI comment. Sticky 924:9494. 914:9218 (one-row version) kept for comparison. Note: hidden, not deleted (instance).

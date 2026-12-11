@@ -1,0 +1,17 @@
+---
+name: figma-gotchas-hub
+description: "Hub linking every Figma plugin/API gotcha memory by family: general, sizing, clone, autolayout paint, instance API limits, collaboration"
+metadata:
+  type: feedback
+---
+
+Index of the Figma gotcha notes (moved out of MEMORY.md to keep the index small). Read the family that matches the problem.
+
+- Figma gotchas: [space-between lone child](feedback_figma_space_between_single_child.md) · [rotated-frame x/y](feedback_figma_rotated_frames.md) · [screenshot flakiness](feedback_figma_screenshot_and_variable_resolution.md) · [apostrophe escaping](feedback_figma_description_apostrophe_escaping.md) · [comments unreadable](feedback_figma_comments_unreadable.md)
+- Figma sizing gotchas: [FILL/HUG order](feedback_figma_fill_hug_collapse_order.md) · [FIXED reverts](feedback_figma_fixed_sizing_reverts.md) · [layoutMode auto-hugs](feedback_figma_layoutmode_conversion_collapse.md) · [.resize() flips to FIXED](feedback_figma_resize_breaks_autolayout_hug.md) · [stale same-script reads](feedback_figma_same_script_stale_reads.md) · [hidden min-size](feedback_figma_hidden_min_size_constraint.md) · [variable-mode baking](feedback_figma_variable_mode_baking.md)
+- Figma clone gotchas: [fix master not clones](feedback_figma_fix_the_master_not_just_clones.md) · [clone collapses FILL](feedback_figma_clone_fill_axis_collapse.md) · [clone wrong page](feedback_figma_clone_wrong_page.md) · [clone drops props](feedback_figma_clone_drops_text_property_refs.md) · [SECTION auto-merge](feedback_figma_section_auto_merge.md) · [row-state swap](feedback_figma_selected_row_state_swap.md)
+- Figma autolayout paint gotchas: [x/y override](feedback_figma_autolayout_child_positioning.md) · [insertChild order](feedback_figma_autolayout_reorder_gotcha.md) · [clip-to-cell](feedback_figma_autolayout_clipping_and_absolute.md) · [frames clip](feedback_figma_overlay_clipping_and_zorder.md) · [white-fill](feedback_figma_autolayout_fill_and_theme_defaults.md) · [.y overridden](feedback_figma_autolayout_flow_vs_manual_y.md) · [paint opacity](feedback_figma_bound_paint_opacity.md) · [Alert fill bug (OBSOLETE, deprecated component)](feedback_figma_inline_alert_invisible_fill.md) · [ABSOLUTE paint](feedback_figma_absolute_paints_over_static.md) · [Section coords](feedback_figma_section_relative_coordinates.md)
+- Figma instance API limits: [nested-slot size](feedback_figma_nested_slot_sizing.md) · [nested resize](feedback_figma_nested_instance_resize.md) · [append/font](feedback_figma_instance_append_and_font_load.md) · [no nested-prop pass](feedback_figma_component_property_api_limits.md) · [stroke/hug](feedback_figma_stroke_weight_hug_size.md) · [maxLines fail](feedback_figma_text_maxlines_silent_failure.md) · [built-in slots](feedback_figma_component_builtin_properties.md)
+- Figma collab gotchas: [live-collab](feedback_figma_live_collab_edit_conflict.md) · [hidden-child](feedback_figma_hidden_unlinked_child_drop.md) · [destructive edit](feedback_figma_destructive_edits.md) · [check scope first](feedback_figma_dont_delete_without_full_scope_check.md) · [atomic rollback](feedback_figma_script_atomic_rollback.md) · [CO file only](feedback_figma_scope_collection_orchestration_only.md) · [deletion ≠ bug](feedback_dont_assume_deletion_is_a_bug.md)
+
+Related: [[feedback_figma_swapcomponent_and_slot_gotchas]], [[feedback_figma_bulk_swap_script_gotchas]], [[feedback_figma_constellation_loading_and_action_patterns]].

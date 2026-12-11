@@ -1,0 +1,19 @@
+---
+name: feedback-figma-hidden-unlinked-child-drop
+description: "Figma silently drops a hidden child node from a fresh instance if it has no linked component property — root cause of the Forms/Checkbox Card detached-frame problem, fixed 2026-10-01"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: d24a30e8-5c28-4036-9157-ae9e27751e36
+  modified: 2026-10-01T17:47:39.631Z
+---
+
+Confirmed, reproducible Figma Plugin API behavior (not a one-off): a component's hidden child node that has **no `componentPropertyReferences` binding** gets silently omitted from a brand-new instance created via `createInstance()` — even though `node.children` on the master itself clearly shows the child present (just `visible: false`). The child isn't hidden on the fresh instance, it's genuinely absent from the tree; `findOne` returns `null` for it, `.children` doesn't list it.
+
+**How this was found:** `Forms/Checkbox Card` (Staging file `DeV14owQKvNZY4rz0tRkCo`, component set `240:1091`) had two hidden children on each `Selected=False`/`Selected=True` variant — `Thumbnail` and `Bottom Row` (nested in `Labels`) — neither gated by any property. A 2026-09-29 session had already hit this (documented in [[project_design_system_audit]]) and worked around it with `detachInstance()` right after creation, which forces full materialization but permanently severs the instance from the master (no more property system, no master-sync). That workaround is what left Resolution Filter's two rows as static, propertyless detached frames — which is exactly what prompted Jackson to ask why the component had no Selected/Unselected boolean at all.
+
+**Root-caused and fixed 2026-10-01**, rather than working around it again: tested directly (fresh `createInstance()`, dumped `.children`) and confirmed the drop still happens on an unmodified master. Fix: add real `BOOLEAN` component properties (`Show Thumbnail`, `Show Description`, `Show Info Icon`) on the component set, then bind each hidden node's `visible` via `componentPropertyReferences` to its new property key. Re-tested — a fresh instance now reliably includes all three nodes. The general rule: **any hidden child with no property link is a latent instantiation bug, not just an "invisible until needed" convenience.** If a component needs optional/hideable content, give it a real boolean (or instance-swap) property before shipping it, not just `visible: false` on a bare child.
+
+**Compounding gotcha hit while fixing this**: after confirming `Icon/Lucide/info` existed and was visible on a live instance, directly toggling `icon.visible = false` (raw property set, not `setProperties`) caused the icon node to vanish from the instance entirely on the *next* read (fresh `use_figma` call) — not just hidden, gone, same failure signature as the original bug. This is a variant of the already-documented "toggling `.visible` on a found child node instead of using `setProperties` leaves the instance unstable" gotcha from [[project_design_system_audit]]'s Title Bar Header section — it applies even to a node that demonstrably existed moments before. **Never raw-toggle `.visible` on an instance descendant that isn't already bound to a component property; add the property binding first, then use `setProperties`.**
+
+How to apply: before reusing any component in this library that has hidden-but-propertyless children (check `componentPropertyReferences` on anything with `visible: false`), assume fresh instances of it will silently drop that content. Either add real boolean/instance-swap properties bound to those nodes first (preferred — fixes it for every future consumer), or if that's out of scope, `detachInstance()` immediately after creation and accept the static, propertyless tradeoff explicitly (document it, don't let it linger as a mystery like this one did for two days).

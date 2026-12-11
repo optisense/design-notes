@@ -1,0 +1,21 @@
+---
+name: feedback-figma-variable-mode-baking
+description: "Bake explicit Semantic Tokens Light/Dark mode onto Figma components/frames meant for reuse, not just the containing page — confirmed by Jackson 2026-09-14 after a real cross-file breakage"
+metadata: 
+  node_type: memory
+  type: feedback
+  originSessionId: 08a1247f-ec5c-4ea8-87d8-8c739b944682
+  modified: 2026-09-15T15:38:29.448Z
+---
+
+When building a Figma component or frame that's meant to always render in one specific mode (e.g. one of Rowan's dark-only surfaces), don't rely on an explicit Light/Dark mode override set only at the **page** level — bake the override directly onto the component and/or the top-level frame itself via `setExplicitVariableModeForCollection`.
+
+**Why**: a Dark-mode-only component ([[project-rowan-v2-exploration]]'s new `Rowan/Gold Card — Dark`) was built and tested only on a sandbox page that itself had an explicit Dark override — it looked correct there. It broke the moment Jackson copy-pasted it into a different file (Collection Orchestration) with no such override: its mode-adaptive `background/bg` token silently fell back to the library's default (Light), turning what should've been a near-black card into a pale cream one. Same root-cause class as an earlier reddish-background bug from earlier in this same project — an ambient/inherited setting that doesn't travel with the node when it's moved or copied.
+
+**How to apply**: for any component/frame intended to be copied elsewhere (a reusable pattern, not a one-off mockup living permanently in one place), explicitly set its own variable mode on the node itself. Confirmed by Jackson ("yes") as the right fix after I diagnosed the cause and proposed it — do this proactively for future Rowan/dark-only componentry rather than waiting for it to break somewhere else first.
+
+**Technical gotcha along the way**: resolving the variable-collection ID to call this on a node in a file that only *consumes* the collection (doesn't own it) requires getting it from an actual bound variable on that file (`variable.variableCollectionId`) — the collection ID string from the *owning* file (e.g. Constellation Library's `VariableCollectionId:58:1632`) does not resolve directly in a consuming file; each consuming file has its own differently-formatted reference to the same remote collection.
+
+**Related Figma Plugin API gotcha (same build)**: calling `.resize()` on an auto-layout node *after* setting its sizing mode to `AUTO` silently reverts that axis back to `FIXED`. Always `resize()` first, then set `primaryAxisSizingMode` / `counterAxisSizingMode` / `layoutSizingHorizontal` / `layoutSizingVertical` last. This caused real, confusing symptoms twice in this session — invisible text (a slot's height stayed collapsed) and clipped wrapped content (a row's height didn't grow to fit two-line text) — before being traced back to this ordering issue both times.
+
+**API-name gotcha, 2026-09-15 (cost real time to find)**: the method is `node.setExplicitVariableModeForCollection(collectionId, modeId)` — **synchronous, no `Async` suffix**. `setExplicitVariableModeForCollectionAsync` (the name that seems obvious by analogy to every other Figma Plugin API async method, and the name `use_figma`'s own skill reference material uses) does not exist on any node type in this MCP environment and throws `"no such property"` on FRAME, INSTANCE, SECTION, and PAGE alike — a misleading error that looks like a wrong-node-type problem but is actually just a wrong method name. Confirmed working on a plain `FrameNode` (wrapping the target content in a transparent frame first if it isn't one already — SECTION/INSTANCE/PAGE were not directly tested with the sync name but FRAME is the safe/known-good target). Diagnosed real root cause of a table's illegible dark-mode text this way: the semantic color tokens (`text/fg`, `text/fg muted`) were already correctly bound and correctly calibrated (confirmed by resolving their Dark-mode primitive aliases directly: `text/fg`→`colors/gray/50` ≈98% white, `text/fg muted`→`colors/gray/400`) — the actual bug was simply that no ancestor frame had ever had an explicit mode set, so they silently resolved against the collection's default (Light) mode while sitting on a hardcoded-dark background. See [[project_table_primitive_build]] for the full fix.
