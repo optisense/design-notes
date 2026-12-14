@@ -136,7 +136,7 @@
 - [Bulk-swap script gotchas](feedback_figma_bulk_swap_script_gotchas.md) — collect ids first, guard ABSOLUTE, re-set sizing, rollback
 - [Mosaic footer component](project_mosaic_footer_component.md) — built in Staging 12/9; swap into screens pending publish
 - [Recurring orders designs](project_recurring_orders_designs.md) — PRD/epics/Figma links; June vs Sept frames; component decision pending
-- [Memory backup to design-notes](project_memory_backup_design_notes.md) — local git ready; push blocked by 403 (paused 12/11)
+- [Memory backup to design-notes](project_memory_backup_design_notes.md) — first push succeeded 12/14; daily launchd backup is next
 - [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
 - [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
 - [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — Ryan's own-component vs slots-shell question, options A/C, done vs held, reply draft
