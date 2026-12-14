@@ -27,3 +27,5 @@ State as of 2026-12-11 (paused by Jackson, "waste of time right now"):
 **Earlier 2026-12-11:** Cause confirmed. The fine-grained token shows "Pending" on github.com/settings/personal-access-tokens (needs approval by an optisense org owner at org Settings > Personal access tokens > Pending requests). Once approved, just re-run the push; token is already saved in ~/.git-credentials. Next step is waiting on the org owner.
 
 **Update 2026-12-14 (later): PUSH SUCCEEDED.** Jackson ran the local push; remote main moved e802ed9..5c35301 and tracking is set. Remaining: offer the daily launchd backup script (Claude cannot push itself; script must run outside the auto-mode classifier).
+
+**Update 2026-12-14 (final): DAILY BACKUP LIVE.** Script ~/.claude/scripts/backup-memory.sh (commit, pull, push; log at ~/.claude/scripts/backup-memory.log) loaded via launchd agent com.jackson.memory-backup, runs daily 12:00. Test run committed and pushed OK. Bash allow rule added for the script. Nothing left to do; if a push ever fails, check the log.

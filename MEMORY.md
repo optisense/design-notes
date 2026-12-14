@@ -136,9 +136,11 @@
 - [Bulk-swap script gotchas](feedback_figma_bulk_swap_script_gotchas.md) — collect ids first, guard ABSOLUTE, re-set sizing, rollback
 - [Mosaic footer component](project_mosaic_footer_component.md) — built in Staging 12/9; swap into screens pending publish
 - [Recurring orders designs](project_recurring_orders_designs.md) — PRD/epics/Figma links; June vs Sept frames; component decision pending
-- [Memory backup to design-notes](project_memory_backup_design_notes.md) — first push succeeded 12/14; daily launchd backup is next
+- [Memory backup to design-notes](project_memory_backup_design_notes.md) — daily launchd backup live since 12/14
 - [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
 - [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
-- [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — Ryan's own-component vs slots-shell question, options A/C, done vs held, reply draft
+- [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — 12/14: 32-variant Staging build, Sensor Selector colors, code refs (skyfi-web RadioTheme), Ryan talking points, graduation steps
 - [Order Detail item card components](project_order_detail_item_card_components.md) — 12/11 WIP set built in Staging; cards 2-8 not converted; slot/nested gotchas
-- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item
+- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item; 12/14 orphaned Metadata Field master restored
+- [Orphaned main component detection](feedback_figma_orphaned_main_component_detection.md) — deleted mains still resolve; check parent chain to PAGE, clone + swap to fix
+- [Capture attempt feedback PRD + no-providers error](project_capture_attempt_feedback_and_no_provider_state.md) — draft PRD status, footer/card wording, Figma frame IDs
