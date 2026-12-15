@@ -144,3 +144,5 @@
 - [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item; 12/14 orphaned Metadata Field master restored
 - [Orphaned main component detection](feedback_figma_orphaned_main_component_detection.md) — deleted mains still resolve; check parent chain to PAGE, clone + swap to fix
 - [Capture attempt feedback PRD + no-providers error](project_capture_attempt_feedback_and_no_provider_state.md) — draft PRD status, footer/card wording, Figma frame IDs
+- [Data Table: Ryan feedback 12/14](project_data_table_ryan_feedback_20261214.md) — decisions, unpublished additions, pending proposals (border fix, row Fill dropdown), mock ids, open items
+- [Don't relitigate agreed plans](feedback_dont_relitigate_agreed_plans.md) — check call notes first; prefer dropdown properties over manual overrides
