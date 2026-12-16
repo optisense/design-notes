@@ -1,9 +1,14 @@
 ---
 name: alerts-toasts-chakra3-alignment
-description: "Jackson wants alerts and toasts aligned with Chakra v3; usage audit (2026-12-08) and the Staging build state; open questions for Ryan"
+description: Jackson wants alerts and toasts aligned with Chakra v3; usage audit (2026-12-08) and the Staging build state; open questions for Ryan
 metadata:
+  node_type: memory
   type: project
+  originSessionId: 98585351-da83-48ca-9888-a6146b07e1c3
+  modified: 2026-12-15T21:41:57.913Z
 ---
+
+**12/15 rounding (Jackson, Constellation, UNPUBLISHED):** `Feedback/Alert` (5321:43006, 10 variants) and `Feedback/Alert Inline` (5332:43163, 20 variants) were radius 0 (radii/none); all four corners now bound to `radii/lg` (8px, matches Buttons/Button next to alerts; no mixing sibling radii). Heights unchanged. `Feedback/Toast` (5321:42321, 5 variants) also bound to radii/lg later 12/15 at Jackson's request, so Alert, Alert Inline and Toast all match (unpublished). Other Feedback-page sets and their radii: Status radii/sm, Skeleton sm/none/full, Status Badge (dot) none/unbound, Empty State none/unbound (layout), Inline Progress Spinner none; not changed. Alternative if 8 feels too round: radii/md (6px).
 
 Jackson (2026-12-08) wants Constellation alerts + toasts aligned with Chakra v3 and Ryan told. Ryan already said "we need to rebuild all of the alerts" ([[project_collection_orchestration]]); Constellation has no toast component at all.
 

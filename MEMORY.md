@@ -127,22 +127,27 @@
 - [Data Table graduation Dec 7](project_data_table_graduation_20261207.md) — primitive in Constellation, Mosaic swapped, old copies to retire
 - [swapComponent + slot gotchas](feedback_figma_swapcomponent_and_slot_gotchas.md) — sizing reset, ID changes, duplicate slot names block publish
 - [CO componentization plan](project_co_componentization_plan.md) — CO screens to components; Resolution swap done 12/10
-- [Alerts/toasts → Chakra v3](project_alerts_toasts_chakra3_alignment.md) — graduated 12/9; CO + Mosaic swapped, other pages pending
+- [Alerts/toasts → Chakra v3](project_alerts_toasts_chakra3_alignment.md) — graduated 12/9; 12/15 Alert, Alert Inline, Toast rounded to radii/lg (unpublished)
 - [Rowan AOI Card + Popover](project_rowan_aoi_card_popover.md) — Ryan built in Staging 12/9; 25 vs 500 km² mismatch, instance status unverified
 - [Menu component exploration](project_menu_component_exploration.md) — Ryan Staging 12/9, Projects updates; Item sm/md/lg, groups, submenu, radio
 - [Constellation-Audit #11 typography](project_constellation_audit_issue11_typography.md) — text styles vs code; 6 unpublished styles
 - [Deprecation description notice](feedback_deprecation_description_notice.md) — dated "Deprecated YYYY-MM-DD: use X instead"
 - [Never use deprecated design assets](feedback_never_use_deprecated_design_assets.md) — standing rule + how to check + known deprecated list
 - [Bulk-swap script gotchas](feedback_figma_bulk_swap_script_gotchas.md) — collect ids first, guard ABSOLUTE, re-set sizing, rollback
-- [Mosaic footer component](project_mosaic_footer_component.md) — built in Staging 12/9; swap into screens pending publish
+- [Mosaic footer component](project_mosaic_footer_component.md) — now `Archive/Mosaic Footer` in Staging, Ryan's comments applied 12/15; paste to Constellation + re-point Mosaic instances next; row gap 8 vs 12 open
 - [Recurring orders designs](project_recurring_orders_designs.md) — PRD/epics/Figma links; June vs Sept frames; component decision pending
 - [Memory backup to design-notes](project_memory_backup_design_notes.md) — daily launchd backup live since 12/14
 - [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
 - [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
 - [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — 12/14: 32-variant Staging build, Sensor Selector colors, code refs (skyfi-web RadioTheme), Ryan talking points, graduation steps
-- [Order Detail item card components](project_order_detail_item_card_components.md) — 12/11 WIP set built in Staging; cards 2-8 not converted; slot/nested gotchas
+- [Order Detail item card components](project_order_detail_item_card_components.md) — Staging set: 12/16 live-app audit, new booleans/Cancelled/Order Header, real slots, Mosaic component (same top buttons, none on children); open items + graduation status
 - [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item; 12/14 orphaned Metadata Field master restored
 - [Orphaned main component detection](feedback_figma_orphaned_main_component_detection.md) — deleted mains still resolve; check parent chain to PAGE, clone + swap to fix
 - [Capture attempt feedback PRD + no-providers error](project_capture_attempt_feedback_and_no_provider_state.md) — draft PRD status, footer/card wording, Figma frame IDs
-- [Data Table: Ryan feedback 12/14](project_data_table_ryan_feedback_20261214.md) — decisions, unpublished additions, pending proposals (border fix, row Fill dropdown), mock ids, open items
+- [Data Table: Ryan feedback 12/14 + 12/15 build log](project_data_table_ryan_feedback_20261214.md) — border fix/centered cells/standard heights published 12/15; Mosaic dividers + highlight rules; row Fill still open; trim long descriptions
 - [Don't relitigate agreed plans](feedback_dont_relitigate_agreed_plans.md) — check call notes first; prefer dropdown properties over manual overrides
+- [Mock test-order setup](reference_skyfi_mock_testing_orders.md) — Confluence docs, AOI repo, dev order status 12/15
+- [Component descriptions: 1-2 sentences](feedback_component_description_length.md) — Ryan: synonyms yes, state detail on variants; my Cell/Row descs too long
+- [Library update isn't automatic](feedback_figma_library_update_not_automatic.md) — consumer files need Update accepted; verify via new child names; screenshot lag
+- [Slot conversion + variant override gotchas](feedback_figma_slot_conversion_and_variant_override_gotchas.md) — frames→slots by hand, variant swap resets overrides, clones lose bindings
+- [Pro gating pattern audit](project_pro_gating_pattern_audit.md) — Figma SkyFi Pro file: tables + 5 design directions, local Usage Meter, open Qs for Ryan
