@@ -150,4 +150,9 @@
 - [Component descriptions: 1-2 sentences](feedback_component_description_length.md) — Ryan: synonyms yes, state detail on variants; my Cell/Row descs too long
 - [Library update isn't automatic](feedback_figma_library_update_not_automatic.md) — consumer files need Update accepted; verify via new child names; screenshot lag
 - [Slot conversion + variant override gotchas](feedback_figma_slot_conversion_and_variant_override_gotchas.md) — frames→slots by hand, variant swap resets overrides, clones lose bindings
-- [Pro gating pattern audit](project_pro_gating_pattern_audit.md) — Figma SkyFi Pro file: tables + 5 design directions, local Usage Meter, open Qs for Ryan
+- [Pro gating pattern audit](project_pro_gating_pattern_audit.md) — Figma SkyFi Pro file: tables + 6 design directions, local Usage Meter, 4-tier pricing page (91:910), next-step options, open Qs for Ryan
+- [SkyFi Pro 2027 tier plan](project_skyfi_pro_2027_tier_plan.md) — Free/Pro $49/Team $79 per user/Enterprise; limits, add-ons, Rowan caps parked, at-limit policy
+- [Design Sync 12/16](project_design_sync_20261216.md) — Duet rogue edit, capture attempts → Item History, Resources bugs, Pro alert/neon yellow, action items
+- [Ask before Constellation changes](feedback_ask_before_constellation_changes.md) — get approval before any Constellation edit; triage/read-only is fine
+- [Instance repoint after graduation](feedback_mosaic_swap_pattern.md) — scan by old set key, swapComponent, restore sizing/props, log rollback
+- [Mosaic footer audit 12/17](project_mosaic_footer_audit_20261217.md) — scene→image, list footers swapped to component + pinned, content fixes; over-limit pricing Q open
