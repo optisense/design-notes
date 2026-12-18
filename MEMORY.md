@@ -140,8 +140,8 @@
 - [Screen Archive completion priorities](project_screen_archive_completion_priorities.md) — priorities, 12/11 status snapshot + next-up list (Cart/My Orders done; Tasking, Archive Mosaic open)
 - [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
 - [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — 12/14: 32-variant Staging build, Sensor Selector colors, code refs (skyfi-web RadioTheme), Ryan talking points, graduation steps
-- [Order Detail item card components](project_order_detail_item_card_components.md) — Staging set: 12/16 live-app audit, new booleans/Cancelled/Order Header, real slots, Mosaic component (same top buttons, none on children); open items + graduation status
-- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — badge clip fixed, tokens bound, props+Scenes slot; plan Type=Mosaic on Cart/Item; 12/14 orphaned Metadata Field master restored
+- [Order Detail item card components](project_order_detail_item_card_components.md) — Staging set + assembled page `2901:3767` (9 cards); old WIP frame deleted 12/18; Card 6/8 icon/history fixes open; not yet graduated
+- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — Ryan paused move 12/16; 12/18: Staging done (units, real chips, Invalid, Collapsed, scene→image), Library swap plan sent, waiting on Ryan
 - [Orphaned main component detection](feedback_figma_orphaned_main_component_detection.md) — deleted mains still resolve; check parent chain to PAGE, clone + swap to fix
 - [Capture attempt feedback PRD + no-providers error](project_capture_attempt_feedback_and_no_provider_state.md) — draft PRD status, footer/card wording, Figma frame IDs
 - [Data Table: Ryan feedback 12/14 + 12/15 build log](project_data_table_ryan_feedback_20261214.md) — border fix/centered cells/standard heights published 12/15; Mosaic dividers + highlight rules; row Fill still open; trim long descriptions
