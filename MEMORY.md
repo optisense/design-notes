@@ -141,7 +141,7 @@
 - [Only build what's in prod](feedback_only_build_whats_in_prod.md) — verify live in app before building flagged/unshipped features
 - [Provider Radio Card strategy](project_provider_radio_card_strategy.md) — 12/14: 32-variant Staging build, Sensor Selector colors, code refs (skyfi-web RadioTheme), Ryan talking points, graduation steps
 - [Order Detail item card components](project_order_detail_item_card_components.md) — Staging set + assembled page `2901:3767` (9 cards); old WIP frame deleted 12/18; Card 6/8 icon/history fixes open; not yet graduated
-- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — Ryan paused move 12/16; 12/18: Staging done (units, real chips, Invalid, Collapsed, scene→image), Library swap plan sent, waiting on Ryan
+- [Mosaic cart card readiness](project_mosaic_cart_card_readiness.md) — 12/18: Mosaic now a published Cart/Item variant in Library, PRD First Pass Flows re-pointed; Staging copy to retire; same-day table Row booleans (Header Row, Summary Row, Show Trailing)
 - [Orphaned main component detection](feedback_figma_orphaned_main_component_detection.md) — deleted mains still resolve; check parent chain to PAGE, clone + swap to fix
 - [Capture attempt feedback PRD + no-providers error](project_capture_attempt_feedback_and_no_provider_state.md) — draft PRD status, footer/card wording, Figma frame IDs
 - [Data Table: Ryan feedback 12/14 + 12/15 build log](project_data_table_ryan_feedback_20261214.md) — border fix/centered cells/standard heights published 12/15; Mosaic dividers + highlight rules; row Fill still open; trim long descriptions
@@ -156,3 +156,4 @@
 - [Ask before Constellation changes](feedback_ask_before_constellation_changes.md) — get approval before any Constellation edit; triage/read-only is fine
 - [Instance repoint after graduation](feedback_mosaic_swap_pattern.md) — scan by old set key, swapComponent, restore sizing/props, log rollback
 - [Mosaic footer audit 12/17](project_mosaic_footer_audit_20261217.md) — scene→image, list footers swapped to component + pinned, content fixes; over-limit pricing Q open
+- [Constellation Filters change list](project_constellation_filters_change_list.md) — 12/18 draft: Filters/* padding + token binding, live mismatches, Pro gaps; pending approval
