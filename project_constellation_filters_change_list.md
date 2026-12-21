@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: e1863d4e-0c9c-40cb-b6e5-86c0fb93a7fb
-  modified: 2026-12-18T22:00:52.143Z
+  modified: 2026-12-21T14:47:51.093Z
 ---
 
 Drafted 2026-12-18 while rebuilding Screen Archive filters (frames `788:6813` Filter Controls (updated 12/18), `790:17084` Filters overlay panel, file JEIDeLGcOeibHPtYAP1vaQ). **Nothing applied to Constellation (Wp2S9zsRL4Xkc6l0G4oqjd).** Per [[feedback_ask_before_constellation_changes]] and [[feedback_constellation_publish_workflow]]: get approval, scoped change in place, publish as one stack with one comment.
@@ -24,3 +24,15 @@ Drafted 2026-12-18 while rebuilding Screen Archive filters (frames `788:6813` Fi
 **Open design question:** top 8 vs bottom 16 is asymmetric in code too (likely optical: title line box adds air above; no comment in code). Jackson asked 12/18 whether bottom should be 8; unresolved, ask Ryan.
 
 **12/18 follow-up (measured live):** Capture Time title is Inter 600 16px / line-height 24; section top to text box = 8px, but cap-height top sits ~13.8px below section top (≈5.8px built-in leading above glyphs). So code's 8 top reads ~14 visible vs 16 bottom. Jackson's proposal: 12px on all sides with top reduced for the leading, e.g. top 8 (~14 visible) / bottom 12. Unconfirmed whether sides also go 16 -> 12. Pending Jackson + Ryan.
+
+## Where we landed (end of 12/18 session)
+
+**Archive frames (Screen Archive, 🟡 Archive page), final state:** `788:6813` and the controls copy `790:17096` inside overlay `790:17084` use the code's values: Resolution/Bands/Provider native (0/0 override, they already carry 16 bottom), Date Range 0 top / 16 bottom, Cloud Cover, Off-Nadir, Capture Time, Sensor 8 top / 16 bottom, all bound to `spacing/2`/`spacing/4`, hug height. Frame 1605 tall, panel 1734. My 10px-top experiment (`spacing/2,5`) was reverted: code and the Spacing page both say no 10px. These are instance overrides, not library changes; the overlay copy is not linked to the controls frame.
+
+**Findings:** library Section Header = 12 sides (raw 10/12/10/12) but content under it = 16 sides; code uses 16 for title row and content (measured live too). So the 12 is a leftover and titles sit 4px left of controls. 12 on all sides would require a code change as well, not just a Figma fix.
+
+**My recommendation (not decided):** keep 16 sides, fix Section Header to 16 sides / 8 top+bottom bound to tokens; section 8 top, bottom 16 (code) or 12 (Jackson's tighter option, ~4px/section tighter than live). Jackson's leaning: 12 everywhere with top lowered for the leading. Two questions open for Ryan: bottom 16 vs 12, sides 16 vs 12 (code change).
+
+**Hand-off:** Note frame "Note for Ryan: Filters section padding" (`802:6124`, 400 wide, right of the overlay panel) written in Screen Archive; Jackson got a short chat message to send Ryan (Figma comments can't be posted by me, so Ryan isn't notified). Nothing edited in Constellation; waiting on Ryan's answer, then an approval from Jackson, then edit per [[feedback_constellation_publish_workflow]] and check Tasking Pass Opportunity Settings + Rebrand Sandbox consumers.
+
+**Other open from this thread:** Archive map frame `757:7496` intentionally kept with old table sidebar; prod-parity screens (Home `784:15791`, Archive `784:15988`, My Areas `784:16407`) not visually re-checked; Pro mockup frames still to be pasted into SkyFi Pro file by Jackson (then verify, ask before deleting old container `114:1750`). See [[project_pro_gating_pattern_audit]].
