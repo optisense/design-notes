@@ -158,3 +158,8 @@
 - [Mosaic footer audit 12/17](project_mosaic_footer_audit_20261217.md) — scene→image
 - [Constellation Filters change list](project_constellation_filters_change_list.md) — 12/18: code=8 top/16 bottom/16 sides; note for Ryan 802:6124; Constellation untouched, awaiting Ryan
 - [Panel Section container padding](project_panel_section_container_padding.md) — 12/21 Ryan idea mocked in Staging; container owns fill/border/inset; awaiting Ryan
+- [Pro Badge size](feedback_pro_badge_size.md) — default 36x36, smaller only for tiny placements
+- [Brent PR 5054 copy review](project_brent_pr5054_payment_copy_review.md) — 12/21 sub-org default payment status strings; feedback given, no reply sent
+- [Design Sync 12/21](project_design_sync_20261221.md) — Pro friction thresholds, padding token, rebrand color, Rowan AOI prompt
+- [Data Table Page variant review 12/22](project_data_table_page_variant_review_20261222.md) — Ryan's Page/Embedded/Mask variants; delete hidden Table Title; reply pending
+- [Constellation-Audit session 12/22](project_constellation_audit_20261222.md) — done/waiting-on-Ryan/needs-publish across #13 #16 #34 #37 #52 #59 #61 #63
