@@ -163,3 +163,13 @@
 - [Design Sync 12/21](project_design_sync_20261221.md) — Pro friction thresholds, padding token, rebrand color, Rowan AOI prompt
 - [Data Table Page variant review 12/22](project_data_table_page_variant_review_20261222.md) — Ryan's Page/Embedded/Mask variants; delete hidden Table Title; reply pending
 - [Constellation-Audit session 12/22](project_constellation_audit_20261222.md) — done/waiting-on-Ryan/needs-publish across #13 #16 #34 #37 #52 #59 #61 #63
+- [My Areas (AOI) Staging build 12/22](project_my_areas_aoi_staging_build_20261222.md) — AOI/Card, List Header, Bulk Bar, Filters Panel; next: assemble 11 states
+- [Ryan My Orders comments 12/22](project_ryan_my_orders_comments_20261222.md) — Order Icon Archive teal vs gray, live-app colors, reply pending
+- [My Areas Screen Archive build 12/22](project_my_areas_screen_archive_build_20261222.md) — 10 new prod-parity frames; gaps listed
+- [Profile/Settings Screen Archive 12/22](project_profile_settings_screen_archive_20261222.md) — prod popover + new design sections; Bulk Invite open
+- [Capture Attempt card stress test 12/23](project_capture_attempt_card_stress_test_20261223.md) — hug truncation limit, Width variant idea, PRD-mapped strings
+- [Provider Radio Card wiring fixes 12/23](project_provider_radio_card_wiring_fixes_20261223.md) — 32 variants wired, class copy, hover token; Excluded state open
+- [AOI/Card icon + watcher count fix 12/23](project_aoi_card_icon_watcher_fix_20261223.md) — published; Screen Archive update pending
+- [Figma comments: draft for paste](feedback_figma_comments_draft_for_paste.md) — MCP can't post comments
+- [Help/FAQ Screen Archive 12/23](project_help_faq_screen_archive_20261223.md) — prod-built FAQ, glass tokens bound; gaps + Ryan questions
+- [My Orders prod parity 12/23](project_my_orders_prod_parity_20261223.md) — 7 new Screen Archive frames; gaps listed
