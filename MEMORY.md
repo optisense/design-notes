@@ -173,3 +173,4 @@
 - [Figma comments: draft for paste](feedback_figma_comments_draft_for_paste.md) — MCP can't post comments
 - [Help/FAQ Screen Archive 12/23](project_help_faq_screen_archive_20261223.md) — prod-built FAQ, glass tokens bound; gaps + Ryan questions
 - [My Orders prod parity 12/23](project_my_orders_prod_parity_20261223.md) — 7 new Screen Archive frames; gaps listed
+- [Projects prod audit 12/23](project_projects_prod_audit_20261223.md) — Figma page vs live app; no Screen Archive Projects page yet
