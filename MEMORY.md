@@ -174,3 +174,4 @@
 - [Help/FAQ Screen Archive 12/23](project_help_faq_screen_archive_20261223.md) — prod-built FAQ, glass tokens bound; gaps + Ryan questions
 - [My Orders prod parity 12/23](project_my_orders_prod_parity_20261223.md) — 7 new Screen Archive frames; gaps listed
 - [Projects prod audit 12/23](project_projects_prod_audit_20261223.md) — Figma page vs live app; no Screen Archive Projects page yet
+- [Panel Section inset build 12/28](project_panel_section_inset_build_20261228.md) — built in Constellation, unpublished; checks before publish
