@@ -115,7 +115,7 @@
 - [Mosaic footer: % of AOI + overlap language rollout](project_mosaic_overlap_language_rollout.md) — screen 04's changes ported to 03/05/05b
 - [Testing ownership debate 11/12](project_testing_ownership_debate_20261112.md) — Mike escalating to Julian/Emil
 - [Jackson's concurrent Figma edits](feedback_jackson_concurrent_figma_edits.md) — diff full text style
-- [SkyFi rebrand 2026](project_skyfi_rebrand_2026.md) — scope unknown
+- [SkyFi rebrand 2026/27](project_skyfi_rebrand_2026.md) — ❖ READ FIRST for rebrand work: palette (TEMP Primitives + Rebrand WIP mode), Ryan's Rebrand Sandbox, node IDs, gotchas
 - [Figma .characters overwrite strips formatting](feedback_figma_characters_overwrite_strips_formatting.md) — use range APIs or reapply
 - [Mosaic nesting + interaction spec](project_mosaic_nesting_and_interaction_spec.md) — hover/selected spec
 - [New frames for iterations](feedback_new_frames_for_iterations.md) — clone into new frames
@@ -174,4 +174,4 @@
 - [Help/FAQ Screen Archive 12/23](project_help_faq_screen_archive_20261223.md) — prod-built FAQ, glass tokens bound; gaps + Ryan questions
 - [My Orders prod parity 12/23](project_my_orders_prod_parity_20261223.md) — 7 new Screen Archive frames; gaps listed
 - [Projects prod audit 12/23](project_projects_prod_audit_20261223.md) — Figma page vs live app; no Screen Archive Projects page yet
-- [Panel Section inset build 12/28](project_panel_section_inset_build_20261228.md) — built in Constellation, unpublished; checks before publish
+- [Panel Section inset build 12/28-29](project_panel_section_inset_build_20261228.md) — final padding values, prod-vs-Figma calls, deletion, awaiting publish + hover decision
